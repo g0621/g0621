@@ -270,7 +270,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 <h2> A Famous Fact/Quote <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif" width="32px"/> </h2>
 <a href="https://github.com/marketplace/actions/quote-readme">
 <!--STARTS_HERE_QUOTE_README-->
-• <i>There are over 1.5 billion instant messaging id’s in the world over.</i>
+• <i>There are more than 5000 new computer viruses are released every month.</i>
 <!--ENDS_HERE_QUOTE_README-->
 </a>
 
